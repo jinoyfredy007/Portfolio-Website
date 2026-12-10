@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="cpp-hex">
+      <path d="M59.2 6.8a9.6 9.6 0 0 1 9.6 0l44.4 25.6a9.6 9.6 0 0 1 4.8 8.3v51.2a9.6 9.6 0 0 1-4.8 8.3l-44.4 25.6a9.6 9.6 0 0 1-9.6 0L14.8 100.2A9.6 9.6 0 0 1 10 91.9V40.7a9.6 9.6 0 0 1 4.8-8.3Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cpp-hex)">
+    <rect width="128" height="128" fill="#659AD2"/>
+    <polygon points="122,30 122,128 6,128 6,99 64,64" fill="#00599C"/>
+    <polygon points="122,99 64,132 6,99 64,64" fill="#004482"/>
+  </g>
+  <path d="M95.2 46a36 36 0 1 0 0 36l-15.6-9a18 18 0 1 1 0-18Z" fill="#FFFFFF"/>
+  <path d="M84 57h4v5h5v4h-5v5h-4v-5h-5v-4h5zm17 0h4v5h5v4h-5v5h-4v-5h-5v-4h5z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jinoy Fredy — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .profile-bio {
+      margin-top: clamp(6px, 1.1vh, 11px);
+    }
+
+    .profile-contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      margin-top: clamp(6px, 1vh, 10px);
+      font-size: clamp(11.5px, 1.5vh, 13px);
+      color: var(--text-secondary);
+    }
+
+    .profile-contact a {
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .profile-contact a:hover {
+      color: var(--accent-green);
+      text-decoration: underline;
+    }
+
+    .profile-links {
+      margin-top: clamp(6px, 1vh, 10px);
+      padding-top: clamp(6px, 1vh, 10px);
+    }
+  </style>
+</head>
+<body>
+  <main class="portfolio-grid">
+
+    <!-- PROFILE -->
+    <section class="card card-profile" aria-label="About">
+      <div>
+        <div class="profile-header">
+          <div class="profile-photo-wrap">
+            <img src="Photo.jpg" alt="Jinoy Fredy" class="profile-photo" />
+          </div>
+          <div class="profile-identity">
+            <h1 class="profile-name">Jinoy Fredy</h1>
+            <p class="profile-subtitle">B.Tech Computer Science &amp; Engineering</p>
+            <p class="profile-location">MITS Kochi · Kerala, India</p>
+          </div>
+        </div>
+        <p class="profile-bio">
+          Computer Science undergraduate building clean web applications, systems tools, and creative software while producing music and sound design.
+        </p>
+        <div class="profile-contact" aria-label="Contact Details">
+          <a href="tel:+918848622673">+91 8848622673</a>
+          <span class="link-sep" aria-hidden="true">·</span>
+          <a href="mailto:jinoyfredy007@gmail.com">jinoyfredy007@gmail.com</a>
+        </div>
+      </div>
+
+      <nav class="profile-links" aria-label="Social Links">
+        <a href="https://www.linkedin.com/in/jinoy-fredy-6869a137b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="link-sep" aria-hidden="true">/</span>
+        <!-- Replace the URL below with your actual GitHub profile link -->
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="card card-skills" aria-label="Skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/c.svg" alt="C Logo" />
+          </div>
+          <span class="skill-label">C</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/cpp.svg" alt="C++ Logo" />
+          </div>
+          <span class="skill-label">C++</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/python.svg" alt="Python Logo" />
+          </div>
+          <span class="skill-label">Python</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/mysql.svg" alt="MySQL Logo" />
+          </div>
+          <span class="skill-label">MySQL</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/logic-pro.svg" alt="Logic Pro Logo" />
+          </div>
+          <span class="skill-label">Logic Pro</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/github.svg" alt="GitHub Logo" />
+          </div>
+          <span class="skill-label">GitHub</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box skill-icon-pair">
+            <img src="assets/icons/html5.svg" alt="HTML5 Logo" />
+            <img src="assets/icons/css3.svg" alt="CSS3 Logo" />
+          </div>
+          <span class="skill-label">HTML &amp; CSS</span>
+        </div>
+
+        <div class="skill-tile">
+          <div class="skill-icon-box">
+            <img src="assets/icons/javascript.svg" alt="JavaScript Logo" />
+          </div>
+          <span class="skill-label">JavaScript</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="card card-experience" aria-label="Experience">
+      <h2 class="section-title">Experience</h2>
+      <ul class="exp-list">
+        <li class="exp-item">
+          <div class="exp-role">Tinker Hub Hackathon</div>
+          <div class="exp-desc">Built rapid software prototypes and collaborative hackathon projects.</div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Music Club Excom</div>
+          <div class="exp-desc">Executive Committee member organizing campus events and live performances.</div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Freelance Web Developer</div>
+          <div class="exp-desc">Designed and delivered responsive websites for local clients.</div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Music Production and Sound Design</div>
+          <div class="exp-desc">Audio programming, background scoring, and track production in Logic Pro.</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION + CERTIFICATIONS STACK -->
+    <div class="middle-stack">
+      <section class="card card-education" aria-label="Education">
+        <h2 class="section-title">Education</h2>
+        <ul class="edu-list">
+          <li class="edu-item">
+            <div class="edu-school">Muthoot Institute of Technology and Science (MITS), Kochi</div>
+            <div class="edu-degree">B.Tech in Computer Science and Engineering</div>
+          </li>
+          <li class="edu-item">
+            <div class="edu-school">St. George HSS</div>
+            <div class="edu-degree">Higher Secondary Education</div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card card-certifications" aria-label="Certifications">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="cert-list">
+          <li class="cert-item">
+            <span class="cert-badge">NPTEL</span>
+            <span class="cert-name">Data Structures and Algorithms (DSA)</span>
+          </li>
+          <li class="cert-item">
+            <span class="cert-badge">NASSCOM</span>
+            <span class="cert-name">Digital Fundamentals</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- PROJECTS -->
+    <section class="card card-projects" aria-label="Projects">
+      <h2 class="section-title">Projects</h2>
+      <ul class="projects-list">
+        <li class="project-item">
+          <span class="project-num">01</span>
+          <div class="project-body">
+            <div class="project-title">Rule 193 Simulator</div>
+            <div class="project-desc">Interactive cellular automaton simulator modeling Rule 193 state transitions.</div>
+          </div>
+        </li>
+
+        <li class="project-item">
+          <span class="project-num">02</span>
+          <div class="project-body">
+            <div class="project-title">W++</div>
+            <div class="project-desc">Esoteric programming language transpiler built in Python with custom syntax.</div>
+          </div>
+        </li>
+
+        <li class="project-item">
+          <span class="project-num">03</span>
+          <div class="project-body">
+            <div class="project-title">Margin</div>
+            <div class="project-desc">Minimal productivity and layout utility focused on clean workflow design.</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+</body>
+</html>
